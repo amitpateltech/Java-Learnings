@@ -17,7 +17,7 @@ public class RemoveDuplicate {
 				count++;
 			}
 		}
-		System.out.println(" "+count);
+	//	System.out.println(" "+count);
 		for(int ele:arr) {
 			System.out.print(" "+ele);
 		}

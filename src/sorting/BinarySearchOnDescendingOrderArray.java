@@ -4,22 +4,22 @@ public class BinarySearchOnDescendingOrderArray {
 	public static void main(String []args) {
 		int arr[]= {7,6,5,4,3,2,1};
 		int n=arr.length;
-		int l=n-1;
-		int h=0;
-		int t=9;
+		int l=0;
+		int h=n-1;
+		int t=5;
 		boolean found=false;
-		while(h<=l) {
-			int mid=(h+l)/2;
+		while(l<=h) {
+			int mid=(l+h)/2;
 			if(arr[mid]==t) {
 				System.out.print("Found -> idx : "+mid+" Value : "+ arr[mid]);
 				found=true;
 				break;
 			}
 			else if(arr[mid]>t) {
-				h=mid+1;
+				l=mid+1;
 			}
 			else {
-				l=mid-1;
+				h=mid-1;
 			}
 		}
 		if(found==false) {
