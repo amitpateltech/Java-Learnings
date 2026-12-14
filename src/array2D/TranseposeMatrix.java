@@ -8,9 +8,7 @@ public class TranseposeMatrix {
 			int temp=arr[i][j];
 			arr[i][j]=arr[j][i];
 			arr[j][i]=temp;
-			//System.out.print( " "+arr[i][j]);
 			}
-			System.out.println();
 		}
 	for(int i=0;i<arr.length;i++) {
 	for (int k=0;k<arr[0].length;k++) {
