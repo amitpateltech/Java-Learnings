@@ -4,6 +4,7 @@ import java.util.ArrayList;
 
 public class SpiralMatrix {
 	public static void main(String []main) {
+		int[][] arr = new int[][]{{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
 		
 	}
 	 public ArrayList<Integer> spirallyTraverse(int[][] arr) {
