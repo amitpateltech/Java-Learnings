@@ -7,8 +7,8 @@ public class Multiplication {
 			    {3, 4}
 			};
 		int[][] crr = {
-			    {2, 3},
-			    {4, 5}
+			    {4, 3},
+			    {4, 6}
 			};
 		int [] []brr=new int[arr.length][arr.length];
 		for(int i=0;i<arr.length;i++) {
