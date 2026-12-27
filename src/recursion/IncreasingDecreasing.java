@@ -9,8 +9,8 @@ public class IncreasingDecreasing {
 		if(num==0) return ;
 		System.out.print(num+" ");
 		print(num-1);
+		if(num==1) return;
 		System.out.print(num+" ");
-		print(num-1);
 	}
 
 }
